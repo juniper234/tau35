@@ -23,9 +23,9 @@ Each GGUF above is 541,903,648 bytes, recovered bit-for-bit and independently ch
 | Archive | Contents | Status |
 | --- | --- | --- |
 | [Original ITM1–5 preview](https://github.com/juniper234/tau35/releases/tag/v0.1.0-preview) | Runtime profiles, learned factors, and historical adapters | Published |
-| ITM1–5 expanded archive | Two full ITM4 F16 text snapshots and three later ITM5 adapters | Recovered; public upload pending |
+| [ITM1–5 expanded archive](https://github.com/juniper234/tau35/releases/tag/itm1-5-expanded-archive) | Two full ITM4 F16 text snapshots and three later ITM5 adapters | Published; hash-verified |
 | [ITM6–8 historical GGUFs](https://github.com/juniper234/tau35/releases/tag/itm6-8-recovered-archive) | Three exact Q4_K_M exports | Published; hash-verified |
-| ITM9 experimental pilot | 958M F16 final pilot tensors | Recovered; public upload pending. Configuration/tokenizer unverified. |
+| [ITM9 experimental pilot](https://github.com/juniper234/tau35/releases/tag/itm9-pilot-archive) | 958M F16 final pilot tensors | Published; weights-only. Configuration/tokenizer unverified. |
 
 The early artifacts are not nine standalone models. Several iterations modify runtime behavior or contain adapter/factor tensors that require the matching base, layout and loader. Read the [artifact guide](ARTIFACTS.md) first. No training data, incomplete checkpoint, or private backup is included.
 

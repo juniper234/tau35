@@ -1,18 +1,18 @@
 # Using the Tau35 model archive
 
-Tau35 is an experimental research series. The original [v0.1.0-preview](https://github.com/juniper234/tau35/releases/tag/v0.1.0-preview) remains unchanged. The ITM6–8 historical GGUFs are now published, while the ITM1–5 expanded archive and ITM9 pilot are staged for publication. SHA-256 verification establishes file identity, not successful inference, benchmark performance, or production suitability.
+Tau35 is an experimental research series. The original [v0.1.0-preview](https://github.com/juniper234/tau35/releases/tag/v0.1.0-preview) remains unchanged. The [expanded ITM1–5 archive](https://github.com/juniper234/tau35/releases/tag/itm1-5-expanded-archive), ITM6–8 historical GGUFs and [ITM9 pilot](https://github.com/juniper234/tau35/releases/tag/itm9-pilot-archive) are now published. SHA-256 verification establishes file identity, not successful inference, benchmark performance, or production suitability.
 
 | Iteration | Artifact | Availability and requirements |
 | --- | --- | --- |
 | ITM1 | Unmodified upstream checkpoint reference and recoverable-attention profile | Original preview; obtain pinned upstream weights separately. Tau35 attention runtime required for experiment. |
 | ITM2 | Four SafeTensors learned MLA factor sets | Original preview; matching lab MLA runtime and upstream weights required. Not standalone models. |
 | ITM3 | Exact-prefix cache profiles (native and optional MLA) | Original preview; unchanged upstream weights or matching ITM2-R3 factors and runtime. |
-| ITM4 | H1/N1 adapters and F16 text-model exports | Original preview adapters; planned expanded archive (upload pending) adds full 752M text-model snapshots, configurations and layout profiles. H1 requires custom hybrid global/sliding-window attention and cache runtime. No new inference test. |
+| ITM4 | H1/N1 adapters and F16 text-model exports | Original preview adapters; [expanded archive](https://github.com/juniper234/tau35/releases/tag/itm1-5-expanded-archive) adds full 752M text-model snapshots, configurations and layout profiles. H1 requires custom hybrid global/sliding-window attention and cache runtime. No new inference test. |
 | ITM5 | Frozen step-359 H1/C1 adapters; compact step-128 parent and matched stage-24 ordinary-/half-rate adapters | Original preview plus expanded archive; matching lab loader, base and layout required. Later adapters are not independently qualified standalone models. |
 | ITM6 | `tau35-itm6-final-q4_k_m.gguf` | [ITM6–8 archive](https://github.com/juniper234/tau35/releases/tag/itm6-8-recovered-archive), original byte-identical GGUF. |
 | ITM7 | `tau35-itm7-final-q4_k_m.gguf` | ITM6–8 archive; original byte-identical GGUF. |
 | ITM8-W4 | `tau35-itm8-w4-q4_k_m.gguf` | ITM6–8 archive; final historically exported candidate, original byte-identical GGUF. |
-| ITM9 | Recovered final pilot F16 tensors (958M, 1,915,186,944 bytes) | Experimental weights-only archive, public upload pending; SHA-256 matches the original. Matching config/tokenizer and loading/inference not independently verified. Incomplete training checkpoint excluded. |
+| ITM9 | Recovered final pilot F16 tensors (958M, 1,915,186,944 bytes) | [Experimental weights-only archive](https://github.com/juniper234/tau35/releases/tag/itm9-pilot-archive); SHA-256 matches the original. Matching config/tokenizer and loading/inference not independently verified. Incomplete training checkpoint excluded. |
 
 ## ITM6–8 file fingerprints
 

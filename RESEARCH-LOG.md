@@ -1,6 +1,6 @@
 # Tau35 research log — ITM1 to ITM9
 
-This document summarizes the project's research sequence through December 2026. It is a retrospective of the documented evaluations, not a new model release or a claim of independently reproduced performance. The original ITM1–5 preview and the recovered ITM6–8 Q4_K_M exports are publicly downloadable; the expanded ITM1–5 and ITM9 pilot archive are staged for publication. The existing ITM1–5 preview files and measurement definitions remain unchanged.
+This document summarizes the project's research sequence through December 2026. It is a retrospective of the documented evaluations, not a new model release or a claim of independently reproduced performance. The original ITM1–5 preview, [expanded ITM1–5 archive](https://github.com/juniper234/tau35/releases/tag/itm1-5-expanded-archive), recovered ITM6–8 Q4_K_M exports and [ITM9 pilot archive](https://github.com/juniper234/tau35/releases/tag/itm9-pilot-archive) are publicly downloadable. The existing ITM1–5 preview files and measurement definitions remain unchanged.
 
 ## Scope and method
 
@@ -123,7 +123,7 @@ The historical W4 export was about 752M parameters; a Q4_K_M file was approximat
 
 **Observed:** The handover described a completed pilot, not a completed qualification. The final pilot model tensors were subsequently archived and their original whole-file SHA-256 verified. Structural inspection identified 540 F16 tensors totaling 957,560,000 stored scalar parameters across 29 language-model layers and associated components. The accompanying training checkpoint archive is incomplete. Artifact integrity does not establish successful model loading, the matching tokenizer/configuration, a completed training run, or improved conversational behavior.
 
-**Decision and lesson:** ITM9 is an archived research candidate, not a validated successor or a benchmark winner. The recovered pilot F16 artifact is staged for a separate weights-only prerelease. More depth and more computing do not automatically produce better answers. The final promotion gate remains unmet in the available records.
+**Decision and lesson:** ITM9 is an archived research candidate, not a validated successor or a benchmark winner. The recovered pilot F16 artifact is preserved in a separate [weights-only prerelease](https://github.com/juniper234/tau35/releases/tag/itm9-pilot-archive). More depth and more computing do not automatically produce better answers. The final promotion gate remains unmet in the available records.
 
 ## Closing observations
 
@@ -131,5 +131,5 @@ The work did not yield a universal replacement for stock Qwen3.5-0.8B. It did yi
 
 The next research project should establish a fresh baseline, define one target capability and explicit retention gates, fix the evaluation protocol, repeat key experiments on another seed, and preserve independently verifiable checkpoints before increasing scope.
 
-The public ITM1–5 documentation and preview are preserved as-is. Results for ITM6–9 are historical internal evaluations summarized for review and discussion; the underlying datasets and private backup locations are not included. The three historical ITM6–8 GGUF exports are recovered byte-for-byte and documented in the ITM6–8 archive. Each has 541,903,648 bytes; the SHA-256 values match the original recorded release fingerprints. The complete ITM9 pilot final weights are staged for a separate weights-only prerelease. The incomplete training checkpoint is not included. No inference or benchmark rerun was performed for this recovery.
+The public ITM1–5 documentation and preview are preserved as-is. Results for ITM6–9 are historical internal evaluations summarized for review and discussion; the underlying datasets and private backup locations are not included. The three historical ITM6–8 GGUF exports are recovered byte-for-byte and documented in the ITM6–8 archive. Each has 541,903,648 bytes; the SHA-256 values match the original recorded release fingerprints. The complete ITM9 pilot final weights are published in a separate [weights-only prerelease](https://github.com/juniper234/tau35/releases/tag/itm9-pilot-archive). The incomplete training checkpoint is not included. No inference or benchmark rerun was performed for this recovery.
 
