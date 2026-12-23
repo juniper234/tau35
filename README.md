@@ -1,28 +1,14 @@
 <p align="center">
-  <img src="tau35-hero.svg" alt="Tau35, AblitAI Lab research archive. Nine iterations, 542 MB final Q4_K_M model, 42.94% historical reported four-suite macro. Conceptual 35 kDa tau-fragment motif." width="100%"/>
+  <img src="tau35-hero.svg" alt="Tau35 — AblitAI Lab. Small-model research, ITM1–9. Historical model archive 2026." width="100%"/>
 </p>
 
-<p align="center">
-  <a href="https://github.com/juniper234/tau35/releases/tag/itm6-8-recovered-archive"><img alt="Download ITM8-W4" src="https://img.shields.io/badge/Download-ITM8--W4-527fcd?style=for-the-badge"/></a>
-  <a href="https://github.com/juniper234/tau35/releases"><img alt="All releases" src="https://img.shields.io/badge/Archives-All_releases-151b2a?style=for-the-badge"/></a>
-  <a href="RESEARCH-LOG.md"><img alt="Nine iteration research log" src="https://img.shields.io/badge/Research-ITM1--9-151b2a?style=for-the-badge"/></a>
-</p>
-
-<p align="center">
-  <a href="#download-the-models">Downloads</a> ·
-  <a href="#research-progression">Research progression</a> ·
-  <a href="#what-the-results-show">Results</a> ·
-  <a href="ARTIFACTS.md">Artifact guide</a> ·
-  <a href="MEASUREMENTS.md">Methodology</a>
-</p>
-
-# Tau35
+<p align="center"><strong><a href="https://github.com/juniper234/tau35/releases/download/itm6-8-recovered-archive/tau35-itm8-w4-q4_k_m.gguf">Download ITM8-W4</a></strong> &nbsp;·&nbsp; <a href="https://github.com/juniper234/tau35/releases">All releases</a> &nbsp;·&nbsp; <a href="RESEARCH-LOG.md">Research log</a></p>
 
 **An independent research series exploring what a small language model can achieve on limited local compute.**
 
 Tau35 began with a practical question: can a small local model retain useful context while consuming less GPU memory? Across nine iterations, that question expanded into attention mechanisms, persistent inference state, learned adaptation, compact reasoning, evaluation discipline and model capacity. The underlying research began from Qwen3.5-0.8B.
 
-The name references the 35 kDa C-terminal fragment of human tau protein (residues 187–441 of 2N4R tau), not the Greek letter. The visual identity uses a conceptual molecular-fragment motif, not an experimentally determined protein structure.
+The name references the 35 kDa C-terminal fragment of human tau protein (residues 187–441 of 2N4R tau), not the Greek letter. Its visual identity uses monochrome halftone and Montserrat typography.
 
 The project preserves successful **and unsuccessful** experiments. ITM8-W4 is the final historical exported candidate; ITM9 is a larger experimental pilot, not a proven successor. These are research artifacts, not a production assistant or a claim of state-of-the-art performance.
 
