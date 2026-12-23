@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="tau35-hero.svg" alt="Tau35 — AblitAI Lab. Small-model research, ITM1–9. Historical model archive 2026." width="100%"/>
+  <img src="tau35-cover-mono.svg" alt="Tau35 — AblitAI Lab. Small-model research, ITM1–9. Historical model archive 2026." width="100%"/>
 </p>
 
 <p align="center"><strong><a href="https://github.com/juniper234/tau35/releases/download/itm6-8-recovered-archive/tau35-itm8-w4-q4_k_m.gguf">Download ITM8-W4</a></strong> &nbsp;·&nbsp; <a href="https://github.com/juniper234/tau35/releases">All releases</a> &nbsp;·&nbsp; <a href="RESEARCH-LOG.md">Research log</a></p>
@@ -41,7 +41,7 @@ On Windows, use `Get-FileHash -Algorithm SHA256 -LiteralPath <file>` and compare
 
 ## Research progression
 
-<img src="iteration-map.svg" alt="Nine iterations across runtime efficiency, learned adaptation, and quality and scale" width="100%"/>
+<img src="tau35-iterations-mono.svg" alt="Nine iterations across runtime efficiency, learned adaptation, and quality and scale" width="100%"/>
 
 | Iteration | Unique development addition | Evidence and lesson |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ Those early runtime measurements were made on an RTX 2060 Super. Review [the ori
 
 ### More targeted training did not improve everything
 
-<img src="w4-scorecard.svg" alt="Historical ITM7 to ITM8-W4 scorecard: GSM8K unchanged; MATH improved 1.50 points; ARC-Challenge declined 2.25 points; MMLU-Pro improved 4.67 points" width="100%"/>
+<img src="tau35-scorecard-mono.svg" alt="Historical ITM7 to ITM8-W4 scorecard: GSM8K unchanged; MATH improved 1.50 points; ARC-Challenge declined 2.25 points; MMLU-Pro improved 4.67 points" width="100%"/>
 
 | Suite | ITM7 | ITM8-W4 | Change |
 | --- | ---: | ---: | ---: |
